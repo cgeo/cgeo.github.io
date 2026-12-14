@@ -13,11 +13,11 @@ Our source code is hosted on [GitHub](https://github.com/cgeo/cgeo). If you want
 
 ## Our website
 
-Like our application also this website is [open source](https://github.com/cgeo/cgeo.github.io). If you want to fix a typo or otherwise improve it, you are welcome to contribute as described in the [readme file](https://github.com/cgeo/cgeo.github.io/blob/master/README.md).
+Like our application, this website is also [open source](https://github.com/cgeo/cgeo.github.io). If you want to fix a typo or otherwise improve it, you are welcome to contribute as described in the [readme file](https://github.com/cgeo/cgeo.github.io/blob/master/README.md).
 
 ## Our user guide
 
-We do also have a [user guide](https://manual.cgeo.org) with a detailed description of all parts of the app. It is already available in some languages. We however need help to update translations and add translations into even more language. Learn here how to [help translating the user guide](https://manual.cgeo.org/en/translation).
+We do also have a [user guide](https://manual.cgeo.org) with a detailed description of all parts of the app. It is already available in some languages. We however need help to update translations and add translations into even more languages. Learn here how to [help translating the user guide](https://manual.cgeo.org/en/translation).
 
 ## Beta Testing
 
