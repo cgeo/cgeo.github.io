@@ -1056,6 +1056,21 @@
                 Wenn du dir nicht sicher bist, ob du es richtig machst, nutze bitte stattdessen die oben beschriebene ZIP-Lösung.
                 
                 Wenn du Probleme feststellst oder weitere Fragen hast, kontaktiere uns gerne unter <a href="mailto:support@cgeo.org?subject=FAQ_theme-slow">support@cgeo.org</a>.
+      - id: hillshading
+        en:
+            title: Hillshading not working
+            content: |
+                If you placed the files correctly but are not seeing any hillshading it might be due to your map theme. Switch to c:geo's "default" map theme to see if it's working then.
+                If that's the case please use another map theme or contact your map theme's author to support hillshading.
+
+                More details can be found in the [Hillshading section of the c:geo user guide](https://manual.cgeo.org/en/offlinemaps#hillshading).
+        de:
+            title: Kartenschattierung funktioniert nicht
+            content: |
+                Falls du die Dateien korrekt abgelegt hast, aber keine Kartenschattierung siehst, liegt das möglicherweise an deinem Kartendesign. Wechsle zum "Default"-Kartendesign von c:geo, um zu prüfen, ob es dann funktioniert.
+                Falls das der Fall ist, nutze ein anderes Kartendesign oder kontaktiere den Autor deines Kartendesigns mit der Bitte, Kartenschattierung zu unterstützen.
+
+                Weitere Informationen findest du im Abschnitt [Hillshading des c:geo Benutzerhandbuchs](https://manual.cgeo.org/en/offlinemaps#hillshading) (nur auf Englisch verfügbar).
 - id: ALC
   title:
     en: Adventure Lab Caches
