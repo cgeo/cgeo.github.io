@@ -14,9 +14,6 @@
   subtitle: Stay informed about c:geo.
   description: Follow us on social media and stay up to date with the latest and greatest about c:geo.
   buttons:
-  - icon: twitter
-    label: Twitter
-    url: https://twitter.com/android_gc
   - icon: facebook
     label: Facebook
     url: https://www.facebook.com/android.geocaching
